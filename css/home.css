@@ -1,0 +1,27 @@
+.section_home {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+	width: 95%;
+	margin: 20px auto;
+}
+
+.section_home_2 {
+
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+	width: 95%;
+	margin: 20px auto;
+}
+
+.p_banner {
+	margin: auto 0;
+	font-size: 3.7dvw;
+	text-align: center;
+	width: 50%;
+}
+
+.img_banner {
+	max-width: 50%;
+}

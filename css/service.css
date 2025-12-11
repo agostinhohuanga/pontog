@@ -1,0 +1,36 @@
+.service {
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	width: 90%;
+	margin-bottom: 20px;
+	align-content: space-between;
+}
+
+.service-banners {
+	display: flex;
+}
+
+.service-menu {
+	width: 100%;
+}
+
+.service-banners div img {
+	width: 95%;
+	height: 200px;
+	border-radius: 10px;
+}
+
+
+div h2 {
+	margin-top: 20px;
+	font-size: 18px;
+	text-align: center;
+}
+
+div p {
+	width: 95%;
+	font-size: 14px;
+	text-indent: 5%;
+	text-align: justify;
+}
